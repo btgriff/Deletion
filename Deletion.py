@@ -20,7 +20,7 @@ START_DATE = date(2026, 12, 17)      # Puzzle #1
 TIMEZONE = "America/New_York"        # When the new puzzle unlocks (midnight here)
 END_LENGTH = 2                       # 1 = shrink to A or I, 2 = stop at any 2-letter word
 MIN_START, MAX_START = 6, 9          # Length range of daily starting words
-SHUFFLE_SEED = 4000              # Change to get a different puzzle order
+SHUFFLE_SEED = 12345              # Change to get a different puzzle order
 FIRST_WORD = None            # Puzzle #1 no matter the seed; set to None to let the seed pick
 BONUS_SKIP_AHEAD = 100       # Bonus words never come from the next this-many daily puzzles
 # ---------------------------------------------------------
